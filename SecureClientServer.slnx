@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="SecureClient/SecureClient.csproj" />
+  <Project Path="SecureServer/SecureServer.csproj" />
+</Solution>

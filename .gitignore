@@ -1,0 +1,14 @@
+# Build Results
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.sln.docstates
+
+# Secrets and Certs (for security, do not commit these)
+*.pfx
+*.cer
+*.key
